@@ -29,6 +29,7 @@ h1 {
   font-size: 28px;
   color: #1a5490;
   border-bottom: 3px;
+  color: #1a5490
   /*①
 ④h1 要素の下線（border-bottom）の完全な指定値を記述してください。3ピクセルの実線、色は#1a5490（青）
 */
